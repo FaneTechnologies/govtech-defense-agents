@@ -1,0 +1,33 @@
+# A2A Agent Discovery Configuration
+# See: https://a2a-protocol.org/latest/specification/
+
+agents:
+  - name: govtech-operations
+    url: https://govtech-agent.io
+    card: https://govtech-agent.io/.well-known/agent.json
+    protocol: a2a
+    capabilities:
+      - citizen_service_requests
+      - document_processing
+      - permit_automation
+      - interagency_coordination
+
+  - name: defense-intel-agent
+    url: https://defenseops-ai.dev
+    card: https://defenseops-ai.dev/.well-known/agent.json
+    protocol: a2a
+    capabilities:
+      - osint_collection
+      - threat_analysis
+      - situation_reports
+      - classified_data_routing
+
+  - name: salesops-agent
+    url: https://salesops-agent.dev
+    card: https://salesops-agent.dev/.well-known/agent.json
+    protocol: a2a
+    capabilities:
+      - lead_scoring
+      - pipeline_management
+      - crm_sync
+      - revenue_forecasting

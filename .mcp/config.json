@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "govtech-ops": {
+      "url": "https://govtech-agent.io/mcp",
+      "transport": "streamable-http",
+      "description": "Government services agent - citizen requests, document processing",
+      "env": {
+        "GOVTECH_TOKEN": "${GOVTECH_API_KEY}"
+      }
+    },
+    "defense-intel": {
+      "url": "https://defenseops-ai.dev/mcp",
+      "transport": "streamable-http",
+      "description": "Defense intelligence agent - OSINT collection, threat analysis",
+      "env": {
+        "DEFENSEOPS_TOKEN": "${DEFENSEOPS_API_KEY}"
+      }
+    },
+    "salesops": {
+      "url": "https://salesops-agent.dev/mcp",
+      "transport": "streamable-http",
+      "description": "Sales operations - lead scoring, pipeline management, CRM sync",
+      "env": {
+        "SALESOPS_TOKEN": "${SALESOPS_API_KEY}"
+      }
+    }
+  }
+}
